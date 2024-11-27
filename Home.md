@@ -1,2 +1,13 @@
 
 ![eu png](https://github.com/user-attachments/assets/f80781f2-9f53-4b83-ab6a-a253d948021e)
+![olho](https://github.com/user-attachments/assets/83a826d1-90f3-4b90-9bec-2a2097a5db0b)
+![Sem título-4_Prancheta 1](https://github.com/user-attachments/assets/dd38690f-993d-4540-855a-e3a406c8c612)
+![shera_Prancheta 1](https://github.com/user-attachments/assets/10bc7cc9-0fcf-47e3-9056-2b3030207622)
+![WhatsApp Image 2024-11-06 at 19 21 02](https://github.com/user-attachments/assets/c5f46f92-a1c9-4160-98c8-e3b51dbfc10a)
+![WhatsApp Image 2024-11-06 at 19 21 03](https://github.com/user-attachments/assets/afdb7bdc-5963-443c-a786-98ca71303512)
+![Happy Hour](https://github.com/user-attachments/assets/d8a8eccb-f54f-4f46-ac0a-33493fb23a66)
+![logo-06](https://github.com/user-attachments/assets/0f3176b3-87c7-4399-9037-d53024a1f432)
+![mulher verde](https://github.com/user-attachments/assets/44dfbf07-de90-46cb-9fd2-2f13dbc9fc88)
+![cogumelo](https://github.com/user-attachments/assets/a0a78579-8271-4e25-b283-a8dd84f4f01e)
+![dragão](https://github.com/user-attachments/assets/ccf49762-8122-488f-8609-f4c318cae270)
+![Sem título-2](https://github.com/user-attachments/assets/ba81e3e8-9369-4f2c-9aba-f9193a451fbe)
